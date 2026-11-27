@@ -1,3 +1,6 @@
 helper/** linguist-vendored=true
+installer/include/** linguist-vendored=true
+installer/docs/** linguist-vendored=true
+installer/Contrib/** linguist-vendored=true
 tooling/** linguist-vendored=true
 keys/sql/**/*.sql linguist-detectable=true
